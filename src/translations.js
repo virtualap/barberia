@@ -1,0 +1,156 @@
+export const translations = {
+  es: {
+    nav: {
+      home: 'Inicio',
+      services: 'Servicios',
+      about: 'Sobre Nosotros',
+      contact: 'Contacto',
+    },
+    hero: {
+      title: 'Barbería Profesional en Houston',
+      subtitle: 'Estilo y tradición para el hombre moderno',
+      cta: 'Reservar Cita',
+    },
+    about: {
+      title: 'Sobre Nosotros',
+      description: 'Bienvenido a nuestra barbería profesional en Houston, TX. Ofrecemos servicios de alta calidad con un toque personal y profesional. Nuestro objetivo es que cada cliente se sienta renovado y con confianza.',
+    },
+    services: {
+      title: 'Nuestros Servicios',
+      haircut: {
+        name: 'Corte de Cabello',
+        description: 'Corte profesional adaptado a tu estilo',
+      },
+      beard: {
+        name: 'Arreglo de Barba',
+        description: 'Perfilado y cuidado de barba experto',
+      },
+      shave: {
+        name: 'Afeitado Clásico',
+        description: 'Afeitado tradicional con toalla caliente',
+      },
+      combo: {
+        name: 'Corte y Barba',
+        description: 'Paquete completo de corte y arreglo de barba',
+      },
+      kids: {
+        name: 'Corte Infantil',
+        description: 'Cortes especiales para niños',
+      },
+      design: {
+        name: 'Diseños',
+        description: 'Diseños creativos y personalizados',
+      },
+    },
+    contact: {
+      title: 'Visítanos',
+      address: 'Houston, Texas',
+      hours: 'Horario',
+      hoursDetail: 'Lunes - Sábado: 9:00 AM - 7:00 PM\nDomingo: 10:00 AM - 5:00 PM',
+      phone: 'Teléfono',
+      getDirections: 'Cómo Llegar',
+    },
+    footer: {
+      rights: 'Todos los derechos reservados',
+    },
+    booking: {
+      title: 'Reservar Cita',
+      name: 'Nombre Completo',
+      namePlaceholder: 'Tu nombre',
+      phone: 'Teléfono',
+      phonePlaceholder: '(123) 456-7890',
+      email: 'Email',
+      emailPlaceholder: 'tu@email.com',
+      service: 'Servicio',
+      selectService: 'Selecciona un servicio',
+      date: 'Fecha',
+      time: 'Hora',
+      selectTime: 'Selecciona una hora',
+      notes: 'Notas Adicionales',
+      notesPlaceholder: 'Alguna preferencia o solicitud especial...',
+      submit: 'Confirmar Reserva',
+      cancel: 'Cancelar',
+      success: '¡Cita Reservada!',
+      successMessage: 'Gracias por tu reserva. Te contactaremos pronto para confirmar tu cita.',
+      close: 'Cerrar',
+      required: 'Este campo es requerido',
+    },
+  },
+  en: {
+    nav: {
+      home: 'Home',
+      services: 'Services',
+      about: 'About Us',
+      contact: 'Contact',
+    },
+    hero: {
+      title: 'Professional Barbershop in Houston',
+      subtitle: 'Style and tradition for the modern man',
+      cta: 'Book Appointment',
+    },
+    about: {
+      title: 'About Us',
+      description: 'Welcome to our professional barbershop in Houston, TX. We offer high-quality services with a personal and professional touch. Our goal is for every client to feel refreshed and confident.',
+    },
+    services: {
+      title: 'Our Services',
+      haircut: {
+        name: 'Haircut',
+        description: 'Professional cut tailored to your style',
+      },
+      beard: {
+        name: 'Beard Trim',
+        description: 'Expert beard shaping and grooming',
+      },
+      shave: {
+        name: 'Classic Shave',
+        description: 'Traditional hot towel shave',
+      },
+      combo: {
+        name: 'Cut & Beard',
+        description: 'Complete haircut and beard trim package',
+      },
+      kids: {
+        name: "Kids' Cut",
+        description: 'Special cuts for children',
+      },
+      design: {
+        name: 'Designs',
+        description: 'Creative and personalized designs',
+      },
+    },
+    contact: {
+      title: 'Visit Us',
+      address: 'Houston, Texas',
+      hours: 'Hours',
+      hoursDetail: 'Monday - Saturday: 9:00 AM - 7:00 PM\nSunday: 10:00 AM - 5:00 PM',
+      phone: 'Phone',
+      getDirections: 'Get Directions',
+    },
+    footer: {
+      rights: 'All rights reserved',
+    },
+    booking: {
+      title: 'Book Appointment',
+      name: 'Full Name',
+      namePlaceholder: 'Your name',
+      phone: 'Phone',
+      phonePlaceholder: '(123) 456-7890',
+      email: 'Email',
+      emailPlaceholder: 'your@email.com',
+      service: 'Service',
+      selectService: 'Select a service',
+      date: 'Date',
+      time: 'Time',
+      selectTime: 'Select a time',
+      notes: 'Additional Notes',
+      notesPlaceholder: 'Any preferences or special requests...',
+      submit: 'Confirm Booking',
+      cancel: 'Cancel',
+      success: 'Appointment Booked!',
+      successMessage: 'Thank you for your booking. We will contact you soon to confirm your appointment.',
+      close: 'Close',
+      required: 'This field is required',
+    },
+  },
+};
